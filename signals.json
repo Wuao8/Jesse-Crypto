@@ -1,17 +1,12 @@
 [
   {
-    "symbol": "USD1USDT",
-    "macd": 2.634e-05,
-    "price": 1.00068
-  },
-  {
-    "symbol": "PORTALUSDT",
-    "macd": 0.00106442,
-    "price": 0.038606
+    "symbol": "CMGONUSDT",
+    "macd": 0.01303293,
+    "price": 37.6
   },
   {
     "symbol": "FOLKSUSDT",
-    "macd": 0.0134449,
-    "price": 2.4042
+    "macd": 0.01374005,
+    "price": 2.4079
   }
 ]
