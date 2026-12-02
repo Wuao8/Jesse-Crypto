@@ -1,32 +1,27 @@
 [
   {
     "symbol": "TSLAONUSDT",
-    "macd": 2.70116307,
-    "price": 414.59
+    "macd": 3.05854199,
+    "price": 419.07
   },
   {
     "symbol": "TSLAXUSDT",
-    "macd": 2.89353189,
-    "price": 414.21
-  },
-  {
-    "symbol": "LISTAUSDT",
-    "macd": 0.00020595,
-    "price": 0.09659
+    "macd": 3.26686522,
+    "price": 418.89
   },
   {
     "symbol": "BZZUSDT",
-    "macd": 0.00082232,
-    "price": 0.083
+    "macd": 0.00234038,
+    "price": 0.10203
   },
   {
     "symbol": "FUSDUSDT",
-    "macd": 4.04e-06,
-    "price": 1.0001
+    "macd": 0.00011572,
+    "price": 1.0015
   },
   {
     "symbol": "FIGHTUSDT",
-    "macd": 0.00112704,
-    "price": 0.021397
+    "macd": 0.00161596,
+    "price": 0.027526
   }
 ]
