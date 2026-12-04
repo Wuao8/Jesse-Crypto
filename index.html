@@ -1,27 +1,152 @@
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Olimpia Weekly MACD</title>
+    <title>OLIMPIA | Weekly MACD</title>
 
     <style>
-    body {
-        background: #000;
-        color: #fff;
-    }
-   </style>
+        :root {
+            --bg: #000;
+            --panel: #15191f;
+            --orange: #f7931a;
+            --text: #e8edf5;
+            --muted: #8993a3;
+            --line: #34302a;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 45px 20px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: Inter, Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 38px;
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--orange);
+            font-size: clamp(25px, 5vw, 36px);
+            letter-spacing: 3px;
+            font-weight: 650;
+        }
+
+        .subtitle {
+            margin-top: 12px;
+            color: var(--muted);
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .signals-box {
+            border: 1px solid var(--orange);
+            border-radius: 10px;
+            padding: 22px;
+            background: var(--panel);
+            box-shadow: 0 0 22px rgba(247, 147, 26, 0.07);
+        }
+
+        .section-title {
+            margin: 0 0 20px;
+            color: var(--orange);
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        #signals p {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            margin: 0;
+            padding: 15px 10px;
+            border-bottom: 1px solid var(--line);
+            color: #cbd3df;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        #signals p:last-child {
+            border-bottom: none;
+        }
+
+        #signals strong {
+            color: var(--orange);
+            font-size: 14px;
+            min-width: 100px;
+        }
+
+        footer {
+            margin-top: 35px;
+            padding-top: 16px;
+            border-top: 1px solid #252525;
+            color: #687386;
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 560px) {
+            body {
+                padding: 30px 14px;
+            }
+
+            .signals-box {
+                padding: 15px;
+            }
+
+            #signals p {
+                gap: 5px;
+                font-size: 12px;
+            }
+
+            #signals strong {
+                min-width: 100%;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <h1>OLIMPIA WEEKLY MACD</h1>
+    <div class="container">
 
-    <p>Scanner MACD settimanale • MEXC Spot USDT</p>
+        <header>
+            <h1>OLIMPIA</h1>
+            <div class="subtitle">Weekly MACD Scanner</div>
+            <div class="subtitle">MEXC Spot · USDT</div>
+        </header>
 
-    <div id="signals">
-        Caricamento segnali...
+        <div class="signals-box">
+            <h2 class="section-title">Segnali rilevati</h2>
+
+            <div id="signals">
+                Caricamento segnali...
+            </div>
+        </div>
+
+        <footer>
+            Analisi tecnica settimanale · Nessun consiglio finanziario
+        </footer>
+
     </div>
 
     <script>
