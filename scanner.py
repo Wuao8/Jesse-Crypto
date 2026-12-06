@@ -1,5 +1,5 @@
 import requests
-import pandas as pd
+import pandas as pd 
 
 BASE_URL = "https://api.mexc.com"
 
