@@ -1,2 +1,2 @@
-# Olimpia-Weekly-MACD
-Weekly MACD Zero Cross Scanner
+# Jesse - Crypto
+Weekly Crypto Scanner
