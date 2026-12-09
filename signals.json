@@ -1,17 +1,17 @@
 [
   {
     "symbol": "MCDONUSDT",
-    "macd": 0.37358821,
-    "price": 290.95
+    "macd": 0.27387311,
+    "price": 289.7
   },
   {
     "symbol": "CSCOONUSDT",
-    "macd": 0.38997881,
-    "price": 119.16
+    "macd": 0.68194462,
+    "price": 122.82
   },
   {
     "symbol": "WODUSDT",
-    "macd": 0.00013337,
-    "price": 0.0118
+    "macd": 0.00021872,
+    "price": 0.01287
   }
 ]
